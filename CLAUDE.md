@@ -74,7 +74,7 @@ All content is served from the `public/` directory:
 ## Security Configuration
 
 Security headers are defined in `public/_headers`:
-- CSP configured for Google Analytics and LiveChat
+- CSP configured for Google Analytics and the mySites.guru live chat (chat.mysites.guru, loader public/js/chat.js)
 - HSTS with preload
 - X-Frame-Options: DENY
 - Strict referrer policy
