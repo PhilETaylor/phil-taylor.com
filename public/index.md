@@ -9,13 +9,13 @@
 
 ## About
 
-Senior software developer specialising in PHP, full-stack SaaS, and complete platform lifecycle architecture, including DevOps. Most often found in the terminal.
+My background is decades of software development in PHP, full-stack SaaS and the whole platform lifecycle, from architecture through to DevOps. Today that goes into Fractional CTO and retained consultancy work for companies globally, much of it white-label or under NDA: the technical solutions, architecture and platforms other companies run their entire business on. Alongside it I run several digital businesses I founded, including [multi-award-winning](https://mysites.guru/awards/) mySites.guru.
 
-Expert in Linux server security, web application, SaaS, and website security, with a long track record of [discovering and responsibly disclosing vulnerabilities](https://mysites.guru/blog/tag/responsible-disclosure/) in critical systems, as a byproduct of my day job writing software, not as an active researcher.
+Organisations around the world call me in when an incident goes beyond what their own team can handle, from hacked systems and Personal Data compromises to forensic analysis of intrusions. Smaller website emergencies go through [fix.mySites.guru](https://fix.mySites.guru).
 
-Entrepreneur and founder of multiple digital businesses. Much of my work runs under white-label arrangements or NDA, building the SaaS platforms that quietly underpin other companies' success.
+Security runs through all of my daily work, across Linux servers, web applications, SaaS products and websites. My [responsible disclosure work](https://mysites.guru/blog/tag/responsible-disclosure/) on critical systems goes back years, with 164 CVEs found and reported since 2018: 19 in Joomla core and 145 across 27 third-party extensions. In 2022 it led to a shortlisting in the Digital Jersey Tech Awards, for a vulnerability I found in the Government of Jersey COVID digital certificate platforms. Anthropic has also enrolled and approved me in its Cyber Verification Program for defensive work, including vulnerability triage and verification, malware analysis and reverse engineering.
 
-When I'm not coding, you'll find me flying or out on the water. I hold a Commercial Pilot Licence, a Qualified Flight Instructor certification, and own my own aircraft. On the water: MCA/RYA Advanced Powerboat commercially endorsed, and several other maritime certifications, plus my own boat.
+Away from code I fly my own aircraft, holding a Commercial Pilot Licence and a Qualified Flight Instructor certification, and take my own boat out with the MCA/RYA Advanced Powerboat certificate, commercially endorsed, among several other maritime certifications.
 
 ## Main Active Areas of Expertise
 
@@ -52,7 +52,7 @@ Get expert help at [fix.mySites.guru](https://fix.mysites.guru/).
 >
 > - BFour Studio LLC, manages 50+ client sites
 
-View all 169 reviews at [mySites.guru](https://mysites.guru/reviews/).
+View all 315 reviews at [mySites.guru](https://mysites.guru/reviews/).
 
 ## Projects
 

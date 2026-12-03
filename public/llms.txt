@@ -10,6 +10,8 @@ Security runs through all of my daily work, across Linux servers, web applicatio
 
 Away from code I fly my own aircraft, holding a Commercial Pilot Licence and a Qualified Flight Instructor certification, and take my own boat out with the MCA/RYA Advanced Powerboat certificate, commercially endorsed, among several other maritime certifications.
 
+You can read reviews of my work on [mySites.guru/reviews](https://mysites.guru/reviews/#phil).
+
 **Core Expertise:** Fractional CTO, PHP, SaaS Architecture, DevOps, Linux Server Management, Web Application Security, Incident Response, Vulnerability Research
 
 **Contact:** For Fractional CTO work, incident response or security, email phil@phil-taylor.com
