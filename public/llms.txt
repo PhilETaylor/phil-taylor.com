@@ -1,12 +1,12 @@
 # Phil E. Taylor
 
-> Fractional CTO and senior software developer: PHP, full-stack SaaS and the whole platform lifecycle, from architecture through to DevOps. Incident responder, security researcher with 130 CVEs, founder of mySites.guru, pilot and powerboat skipper.
+> Fractional CTO and senior software developer: PHP, full-stack SaaS and the whole platform lifecycle, from architecture through to DevOps. Incident responder, security researcher with 164 CVEs, founder of mySites.guru, pilot and powerboat skipper.
 
 My background is decades of software development in PHP, full-stack SaaS and the whole platform lifecycle, from architecture through to DevOps. Today that goes into Fractional CTO and retained consultancy work for companies globally, much of it white-label or under NDA: the technical solutions, architecture and platforms other companies run their entire business on. Alongside it I run several digital businesses I founded, including [multi-award-winning](https://mysites.guru/awards/) mySites.guru.
 
 Organisations around the world call me in when an incident goes beyond what their own team can handle, from hacked systems and Personal Data compromises to forensic analysis of intrusions. Smaller website emergencies go through [fix.mySites.guru](https://fix.mySites.guru).
 
-Security runs through all of my daily work, across Linux servers, web applications, SaaS products and websites. My [responsible disclosure work](https://mysites.guru/blog/tag/responsible-disclosure/) on critical systems goes back years, with 130 CVEs found and reported since 2018: 15 in Joomla core and 115 across 26 third-party extensions. In 2022 it led to a shortlisting in the Digital Jersey Tech Awards, for a vulnerability I found in the Government of Jersey COVID digital certificate platforms. Anthropic has also enrolled and approved me in its Cyber Verification Program for defensive work, including vulnerability triage and verification, malware analysis and reverse engineering.
+Security runs through all of my daily work, across Linux servers, web applications, SaaS products and websites. My [responsible disclosure work](https://mysites.guru/blog/tag/responsible-disclosure/) on critical systems goes back years, with 164 CVEs found and reported since 2018: 19 in Joomla core and 145 across 27 third-party extensions. In 2022 it led to a shortlisting in the Digital Jersey Tech Awards, for a vulnerability I found in the Government of Jersey COVID digital certificate platforms. Anthropic has also enrolled and approved me in its Cyber Verification Program for defensive work, including vulnerability triage and verification, malware analysis and reverse engineering.
 
 Away from code I fly my own aircraft, holding a Commercial Pilot Licence and a Qualified Flight Instructor certification, and take my own boat out with the MCA/RYA Advanced Powerboat certificate, commercially endorsed, among several other maritime certifications.
 
