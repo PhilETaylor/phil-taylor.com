@@ -9,7 +9,7 @@
   --font-mono: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace;
 
   /* Primer light palette */
-  --color-primer-fg: #1f2328;
+  --color-primer-fg: #0e1116;
   --color-primer-fg-muted: #656d76;
   --color-primer-fg-subtle: #6e7781;
   --color-primer-canvas: #ffffff;
@@ -150,24 +150,26 @@ html {
 }
 
 /* Primer link styles */
+/* Links take the text colour; the underline is the cue (WCAG 1.4.1) */
 a {
-  color: var(--color-primer-accent-fg);
-  text-decoration: none;
-}
-
-a:hover {
-  text-decoration: underline;
-}
-
-/* Links inside running text need a non-colour cue (WCAG 1.4.1) */
-p a {
+  color: inherit;
   text-decoration: underline;
   text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
   text-underline-offset: 2px;
 }
 
-p a:hover {
+a:hover {
   text-decoration-color: currentColor;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--color-primer-accent-fg);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+::selection {
+  background-color: color-mix(in srgb, var(--color-primer-accent-fg) 22%, transparent);
 }
 
 /* No underline on card links */
