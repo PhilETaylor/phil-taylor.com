@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-28
+
+### Changed
+- Homepage title is now "Phil E. Taylor - mySites.guru Founder & Joomla Security Expert", with a full meta description, in the search and social tags
+
 ## 2026-09-26
 
 ### Changed
